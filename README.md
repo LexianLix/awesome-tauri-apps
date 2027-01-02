@@ -88,6 +88,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 ## Media & Recording
 
+- [BiliKino](https://github.com/LexianLix/BiliKino) - Free, open-source third-party Bilibili desktop client for Windows with a liquid-glass UI, ad-free playback, anti-PCDN protection, AI bandwidth saving, multi-screen live streams and music rooms.
 - [Cap](https://github.com/CapSoftware/Cap) - Open-source screen recorder and sharing tool. (Commercial)
 - [Musicat](https://github.com/basharovV/musicat) - Sleek desktop music player and tagger for offline music.
 - [Spacedrive](https://github.com/spacedriveapp/spacedrive) - Cross-device virtual file explorer.
